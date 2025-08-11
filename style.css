@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: url(image/abstract-background-gradient-blue-purple-red-you-can-use-this-background-for-your-content-like-as-video-streaming-promotion-gaming-advertise-presentation-etc-free-photo.jpg) no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+.calculator{
+    background: rgba(90, 37, 78, 0.9);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(102, 0, 63, 0.2);
+    box-shadow: 0 0 30px rgba(102, 0, 63, 0.2);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 30px rgba(90, 37, 78, 0.9);
+    width: 300px;
+}
+.screen{
+    background: #7e0163;
+    color: #ffffff;
+    font-size: 24px;
+    text-align: left;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow-x: auto;
+}
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+}
+.btn{
+    padding: 20px;
+    background: #6c1f6d;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.btn:hover{
+    background: #ae01a5;
+    color: #000;
+}
+.equal{
+    grid-column: span 2;
+    background: #ae01a5;
+    color: #000;
+}
+.clear{
+    background: #220613;
+}
